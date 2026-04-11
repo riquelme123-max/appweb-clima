@@ -1,23 +1,35 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8" />
     <title>Climax de hj</title>
     <link rel="stylesheet" href="estilo.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
-    <h1>Climax de hj</h1>
-    <input type="text" id="cidade" placeholder="Digite o nome da cidade" />
-    <button onclick="buscarClima()" id="buscar">Buscar</button>
+    <div class="container">
+        <h1>Climax de hj</h1>
+        <div class="caixa-busca">
+            <input type="text" id="cidade" placeholder="Digite o nome da cidade" />
+            <button onclick="buscarClima()" id="buscar">Buscar</button>
+        </div>
+        <div class="caixa-resultado">
+            <h2>Resultado</h2>
+            <div id="resultado">Nenhum dado ainda...</div>
+        </div>
 
-    <div id="resultado">
-
+        
     </div>
-    
+
+
+
 
     <script src="logica.js"></script>
 </body>
+
 </html>
